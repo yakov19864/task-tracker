@@ -14,7 +14,7 @@ async def register(user_data: UserCreate, db: AsyncSession = Depends(get_db)):
     Регистрация нового пользователя.
     
     - Проверяет уникальность email
-    - Хеширует пароль с помощью bcrypt
+    - Хеширует пароль с помощью Argon2id
     - Возвращает 409, если email уже занят
     """
     # Проверяем, существует ли пользователь с таким email
